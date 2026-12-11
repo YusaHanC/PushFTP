@@ -1,0 +1,56 @@
+{
+  "name": "pushftp",
+  "version": "0.1.0",
+  "description": "Push PHP, HTML, CSS, and web projects to FTP/FTPS/SFTP servers like git push — via CLI or minimal desktop UI.",
+  "author": "Yuşa Han Çığ <support@yusahancig.com.tr>",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "dist/electron/main.js",
+  "bin": {
+    "pushftp": "bin/pushftp.js"
+  },
+  "scripts": {
+    "build:core": "tsc -p tsconfig.node.json",
+    "build:ui": "vite build",
+    "build": "npm run build:core && npm run build:ui",
+    "dev:ui": "vite",
+    "start": "npm run build && electron .",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.ui.json --noEmit"
+  },
+  "keywords": [
+    "ftp",
+    "ftps",
+    "sftp",
+    "deploy",
+    "git",
+    "php",
+    "static-site",
+    "cli",
+    "electron",
+    "source-available",
+    "non-commercial"
+  ],
+  "dependencies": {
+    "basic-ftp": "^5.0.5",
+    "commander": "^13.1.0",
+    "ignore": "^7.0.3",
+    "picocolors": "^1.1.1",
+    "ssh2-sftp-client": "^11.0.0"
+  },
+  "optionalDependencies": {
+    "electron": "^35.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/ssh2-sftp-client": "^9.0.6",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.7"
+  }
+}

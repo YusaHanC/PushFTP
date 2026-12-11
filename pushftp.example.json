@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "my-php-site",
+  "protocol": "ftp",
+  "host": "ftp.example.com",
+  "port": 21,
+  "remotePath": "/htdocs",
+  "localDir": ".",
+  "mode": "working",
+  "buildCommand": "",
+  "deleteRemoved": false,
+  "respectGitignore": true,
+  "allowInsecureTls": false,
+  "ignore": [
+    "node_modules/",
+    ".env",
+    ".env.*"
+  ]
+}

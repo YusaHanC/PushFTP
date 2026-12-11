@@ -1,0 +1,8 @@
+# Example .ftpignore — place in your project root to customize excluded paths
+*.log
+*.bak
+.vscode/
+.idea/
+tmp/
+uploads/
+cache/
